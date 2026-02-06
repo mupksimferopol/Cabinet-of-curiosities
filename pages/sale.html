@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оценка - Кабинет Редкостей</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="shortcut icon" href="../img/СтараяКамера.png">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+           <a href="../index.html"><h1 class="logo">Кабинет Редкостей</h1></a>
+            <nav>
+                <a href="../index.html">Главная</a>
+                <a href="catalog.html">Каталог</a>
+                <a href="sale.html" class="active">Оценка</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h2>Оценка антиквариата</h2>
+            <p>Профессиональная оценка ваших предметов</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="process">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Консультация</h3>
+                <p>Отправьте фото или приезжайте на консультацию</p>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>Экспертиза</h3>
+                <p>Детальное изучение предмета экспертами</p>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>Оценка</h3>
+                <p>Определение рыночной стоимости</p>
+            </div>
+            <div class="step">
+                <div class="step-number">4</div>
+                <h3>Сделка</h3>
+                <p>Оформление сделки и оплата</p>
+            </div>
+        </div>
+
+        <div class="appraisal-form">
+            <h3>Запрос на оценку</h3>
+            <p>Заполните форму, и наш эксперт свяжется с вами</p>
+            
+            <form>
+                <div class="form-row">
+                    <input type="text" placeholder="Ваше имя" required>
+                    <input type="tel" placeholder="Телефон" required>
+                </div>
+                
+                <input type="email" placeholder="Email" required>
+                
+                <select required>
+                    <option value="">Категория предмета</option>
+                    <option value="books">Книги и документы</option>
+                    <option value="jewelry">Ювелирные изделия</option>
+                    <option value="art">Живопись и графика</option>
+                    <option value="clocks">Часы и приборы</option>
+                    <option value="other">Другое</option>
+                </select>
+                
+                <textarea placeholder="Описание предмета" rows="4" required></textarea>
+                
+                <div class="file-upload">
+                    <label for="photos"><i class="fas fa-camera"></i> Прикрепить фотографии</label>
+                    <input type="file" id="photos" multiple accept="image/*">
+                </div>
+                
+                <div class="checkbox">
+                    <input type="checkbox" id="agree" required>
+                    <label for="agree">Согласен на обработку данных</label>
+                </div>
+                
+                <button type="submit" class="btn">Отправить запрос</button>
+            </form>
+        </div>
+
+        <div class="faq">
+            <h3>Частые вопросы</h3>
+            <div class="faq-item">
+                <h4><i class="fas fa-question-circle"></i> Сколько стоит оценка?</h4>
+                <p>Предварительная оценка по фото - бесплатно. Экспертиза в лаборатории оплачивается отдельно.</p>
+            </div>
+            <div class="faq-item">
+                <h4><i class="fas fa-question-circle"></i> Как быстро проводится оценка?</h4>
+                <p>По фото - 1-2 дня. В лаборатории - от 3 до 7 рабочих дней.</p>
+            </div>
+            <div class="faq-item">
+                <h4><i class="fas fa-question-circle"></i> Можно ли оценить дистанционно?</h4>
+                <p>Да, для предварительной оценки достаточно фотографий.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+    <div class="footer-content">
+        <div class="footer-left">
+            <h3>Кабинет Редкостей</h3>
+            <p>Антикварный магазин с 1998 года</p>
+        </div>
+        <div class="footer-right">
+            <p>Москва, ул. Старая Басманная, 15</p>
+            <p>+7 (978) 109-04-95</p>
+        </div>
+    </div>
+    <p class="copyright">&copy; 2026 Кабинет Редкостей</p>
+</footer>
+</body>
+</html>
